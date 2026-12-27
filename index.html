@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gene Explainer</title>
+<meta name="description" content="Find human genes by question, see how strong the evidence is, and keep the sources.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a id="home" href="#"><h1>Gene Explainer</h1></a>
+  <a id="shelf-link" href="#view=shelf">My shelf (<span id="shelf-count">0</span>)</a>
+</header>
+<p id="message" role="status"></p>
+
+<main>
+  <section id="find">
+    <form id="filters" role="search">
+      <label id="search">Gene, nickname or disease <input type="search" name="q" autocomplete="off" spellcheck="false" placeholder="Try p53 or cystic fibrosis"></label>
+      <details id="more" open>
+        <summary>Filters</summary>
+        <div id="fields">
+          <label>Unusually active in <select name="tissue"><option value="">Any tissue</option></select></label>
+          <label>Chromosome <select name="chromosome"><option value="">Any</option></select></label>
+          <label>Reviewed disease <input name="disease" list="diseases" autocomplete="off" placeholder="Any"></label>
+          <datalist id="diseases"></datalist>
+          <label>Inheritance <select name="inheritance"><option value="">Any</option></select></label>
+          <fieldset><legend>How sure are experts?</legend><div id="levels"></div></fieldset>
+          <button type="button" id="clear" class="plain">Clear all</button>
+        </div>
+      </details>
+    </form>
+    <div id="results" aria-live="polite">
+      <div id="starters">
+        <h2>Start with a question</h2>
+        <p>You don’t need a gene name. Pick one of these, or use the filters to ask your own.</p>
+        <ul>
+          <li><a href="#tissue=heart+muscle&amp;levels=0">Which genes unusually active in the heart have a definite disease link?</a></li>
+          <li><a href="#disease=brugada&amp;levels=4">Which genes were linked to Brugada syndrome, then disputed?</a></li>
+          <li><a href="#tissue=retina&amp;inheritance=AR&amp;levels=0">Which retina genes cause recessive conditions?</a></li>
+          <li><a href="#q=p40">Which gene is “p40”?</a></li>
+        </ul>
+      </div>
+      <div id="found" hidden>
+        <div id="which" hidden></div>
+        <p id="count"></p>
+        <ol id="list"></ol>
+        <button type="button" id="show-more" class="plain" hidden>Show more</button>
+      </div>
+    </div>
+  </section>
+  <article id="gene" hidden></article>
+  <section id="shelf" hidden></section>
+</main>
+
+<footer>
+  <p>For studying only. This is not medical advice, and it can’t explain a genetic test result.</p>
+  <p>Data from <a href="https://www.genenames.org/">HGNC</a>, <a href="https://clinicalgenome.org/">ClinGen</a>, <a href="https://www.proteinatlas.org/">Human Protein Atlas</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), <a href="https://medlineplus.gov/genetics/">MedlinePlus Genetics</a>, <a href="https://www.ncbi.nlm.nih.gov/gene">NCBI Gene</a> and <a href="https://www.uniprot.org/">UniProt</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). <span id="updated"></span></p>
+</footer>
+<script src="data/genes.js" defer></script>
+<script src="find.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
