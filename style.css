@@ -69,7 +69,7 @@ details[open] > summary::after { content: '–'; }
 .title .full { font-size: 20px; }
 .row { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: center; }
 .source { font-size: 14px; color: var(--soft); display: flex; flex-wrap: wrap; gap: 0 16px; align-items: center; }
-.source button { min-height: 36px; padding: 4px 0; font-size: 14px; }
+.source button { min-height: 36px; padding: 4px 0; font-size: 14px; min-width: 92px; text-align: left; }
 .claims { margin: 0; padding: 0; list-style: none; }
 .claims li { padding: 14px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 4px 20px; }
 .claims .level { align-self: start; }

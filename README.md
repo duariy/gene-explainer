@@ -2,6 +2,16 @@
 
 A website for students that finds human genes by question, shows how strong the evidence is and keeps the sources.
 
+**[Try the Gene Explainer](https://duariy.github.io/gene-explainer/)**
+
+<img src="demo.gif" width="800" alt="Finding genes whose link to Brugada syndrome is disputed, opening ANK2, searching the nickname p40, then comparing ANK2 and CFTR on the study shelf.">
+
+*The recording is trimmed and partly sped up.*
+
+## Why I made it
+
+Looking up a gene can take students ages because the information is spread across so many databases. I wanted one site they can keep on standby to find genes with filters, see how sure experts are about each disease link and know where the information came from.
+
 ## What it does
 
 - **Find by filters:** choose a tissue, chromosome, disease, inheritance pattern and strength of evidence. You don't need a gene name to start.
@@ -23,12 +33,18 @@ A website for students that finds human genes by question, shows how strong the 
 
 The descriptions are the databases' own words. None of them are written by AI.
 
-## Limits
+## Good to know
 
 - It is for studying only. It is not medical advice and can't explain a genetic test result.
-- It covers human genes only. ClinGen has reviewed about 3,100 of them, and the rest say "not reviewed yet".
 - "Unusually active" means much more active than in most other tissues. A gene can still matter elsewhere. CFTR is a good example: it is linked to cystic fibrosis, which affects the lungs, but it stands out in the pancreas.
-- The gene list, reviews and tissue data are a copy from the date shown at the bottom of the page.
+
+## Future improvements
+
+The site doesn't do these yet. I plan to add them:
+
+- Cover more diseases. ClinGen has reviewed about 3,100 genes so far, and the rest say "not reviewed yet".
+- Refresh the data automatically. Right now it is a copy from the date shown at the bottom of the page.
+- Add genes from other species. Right now it covers human genes only.
 
 ## Privacy
 

@@ -27,9 +27,13 @@ function levelBadge(level) {
   return el('span', { className: 'level' }, mark, name);
 }
 
-async function copy(text, done) {
-  try { await navigator.clipboard.writeText(text); say(done); }
-  catch { window.prompt('Copy this:', text); }
+/** Copies text, then shows it worked on the button itself for a moment. */
+async function copy(text, button) {
+  try { await navigator.clipboard.writeText(text); }
+  catch { window.prompt('Copy this:', text); return; }
+  button.textContent = 'Copied ✓';
+  clearTimeout(button.timer);
+  button.timer = setTimeout(() => { button.textContent = 'Copy citation'; }, 2000);
 }
 
 // ---------- Sources and citations ----------
@@ -50,7 +54,7 @@ const ncbiPage = g => `https://www.ncbi.nlm.nih.gov/gene/${g.entrez}`;
 const uniprotPage = g => `https://www.uniprot.org/uniprotkb/${g.uniprot}`;
 function source(name, url, citation, extra) {
   return el('p', { className: 'source' }, el('span', {}, 'Source: ', link(name, url)), extra && el('span', {}, extra),
-    el('button', { type: 'button', className: 'plain', onclick: () => copy(citation, 'Citation copied.') }, 'Copy citation'));
+    el('button', { type: 'button', className: 'plain', ariaLive: 'polite', onclick: event => copy(citation, event.currentTarget) }, 'Copy citation'));
 }
 
 // ---------- Descriptions ----------
