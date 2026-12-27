@@ -6,8 +6,6 @@ A website for students that finds human genes by question, shows how strong the 
 
 <img src="demo.gif" width="800" alt="Finding genes whose link to Brugada syndrome is disputed, opening ANK2, searching the nickname p40, then comparing ANK2 and CFTR on the study shelf.">
 
-*The recording is trimmed and partly sped up.*
-
 ## Why I made it
 
 I had never properly studied biology before my first bioinformatics course, so all the new symbols and facts felt like an overload. There are great websites that explain them but they can be hard to find if you don't know they exist. So I picked out the ones I knew had what I needed and brought their information together in one place.
