@@ -10,7 +10,7 @@ A website for students that finds human genes by question, shows how strong the 
 
 ## Why I made it
 
-Looking up a gene can take students ages because the information is spread across so many databases. I wanted one site they can keep on standby to find genes with filters, see how sure experts are about each disease link and know where the information came from.
+I had never properly studied biology before my first bioinformatics course, so all the new symbols and facts felt like an overload. There are great websites that explain them but they can be hard to find if you don't know they exist. So I picked out the ones I knew had what I needed and brought their information together in one place.
 
 ## What it does
 
